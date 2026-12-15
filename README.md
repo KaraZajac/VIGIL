@@ -354,6 +354,10 @@ devices come from the Bluetooth SIG's Assigned Numbers company identifier list,
 bundled as `app/src/main/assets/bt_company_ids.tsv` (`tools/sig2tsv.py` rebuilds
 it from the SIG's file).
 
+## Community
+
+Questions and ideas are welcome in this project's thread in [The Abyss](https://discord.gg/TGh8Ww2acj), my Discord server for cybersecurity, geopolitics, elections and privacy.
+
 ## License
 
 VIGIL is released under the [BSD 3-Clause License](LICENSE). The web fonts in
